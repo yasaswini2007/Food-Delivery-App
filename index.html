@@ -2,27 +2,52 @@
 <html>
 <head>
     <title>Food Delivery App</title>
-    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background: #f5f5f5;
+        }
+
+        .food {
+            background: white;
+            padding: 20px;
+            margin: 20px;
+            border-radius: 10px;
+        }
+
+        button {
+            background: green;
+            color: white;
+            padding: 10px;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
 </head>
+
 <body>
+
     <h1>Online Food Delivery</h1>
 
     <div class="food">
         <h2>Pizza</h2>
         <p>Price: Rs.250</p>
-        <button onclick="orderFood('Pizza')">
-            Order Now
-        </button>
+        <button onclick="orderFood('Pizza')">Order Now</button>
     </div>
 
     <div class="food">
         <h2>Burger</h2>
         <p>Price: Rs.120</p>
-        <button onclick="orderFood('Burger')">
-            Order Now
-        </button>
+        <button onclick="orderFood('Burger')">Order Now</button>
     </div>
 
-    <script src="./script.js" defer></script>
+    <script>
+        function orderFood(item) {
+            alert(item + " ordered successfully!");
+        }
+    </script>
+
 </body>
 </html>
